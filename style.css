@@ -1,0 +1,527 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Noto Kufi Arabic", sans-serif;
+
+
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hidden {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+body {
+   background-color: #fdf9f9;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 90%;
+  margin: auto;
+}
+
+
+header {
+    height: 100vh;
+    background: url(images/head-bg.jpg)  center center/cover no-repeat;
+}
+
+#navbar {
+  display: flex;
+  justify-content: space-between;  
+  align-items: center;
+  padding-top: 1rem;
+  position: sticky;
+  top: 0;
+  background: transparent;
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid #f3bf4d;
+}
+
+#navbar img {
+    width: 60px;
+    margin-left: 6rem;
+    padding-bottom: .5rem;
+    animation: mov 3s ease;
+    
+}
+
+
+
+#navbar ul {
+    display: flex;
+    margin-right: 6rem;
+     animation: mov 3s ease;
+}
+
+@keyframes mov {
+  0% {
+    transform: translateY(-200px);
+  }
+  100% {
+    transform: translateY(0);
+    }
+}
+
+#navbar ul li {
+    padding: 0 20px;
+}
+
+
+#navbar ul li a {
+    color: white;
+    font-weight: 600;
+    font-size: 17px;
+    padding-bottom: 10px;
+}
+
+#navbar ul li a:hover {
+    border-bottom: 1px solid #f3bf4d;
+}
+
+
+#navbar .logoo p {
+    color: white;
+    padding-left: 6rem;
+    font-size: 18px;
+  
+}
+
+.logoo {
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-bottom: 1rem;
+}
+
+#history
+{
+  background-color: #fdf9f9;
+}
+
+#history  h1 {
+  font-size: 40px;
+  color: #c50a0ad7;
+  font-weight: 900;
+  text-align: center;
+    margin: 6rem 0;
+     border-bottom: 2px dashed gold;
+  padding-bottom: 20px;
+
+}
+
+  
+
+
+#history .content {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 3rem;
+
+}
+
+#history .content .image .im img {
+  width: 300px;
+  height: 170px;
+  border-radius: 20px;
+
+}
+
+#history .content .image .im {
+   margin: 1.8rem 0;
+   text-align: center;
+}
+
+#history .content-title .title {
+  padding-bottom: 2.5rem;
+}
+
+#history .content-title .title h2 {
+  color: red;
+  font-weight: 900;
+}
+
+#history .content-title .title p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+
+#Championships h1 {
+  font-size: 36px;
+  color: #ffffff;
+  text-align: center;
+  padding: 6rem 0 3rem;
+  
+  padding-bottom: 20px;
+}
+
+#Championships .title {
+  background-color: #d5001c;
+  width: 100%;
+  height: 100%;
+  border-top: 2px dashed gold;
+  border-radius: 0 0 7px 7px;
+
+}
+
+#Championships h1  span{
+  font-size: 36px;
+  font-weight: 900;
+  
+}
+
+#Championships {
+  background-color: #d5001c;
+}
+
+#Championships .content {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 30px;
+ padding-bottom: 2rem;
+ 
+}
+
+#Championships .content .trophy {
+  background-color: #ef1c25;
+  width: 250px;
+  height: 340px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 2px solid gold;
+  border-radius: 10px;
+    line-height: 1.5;
+
+}
+
+#Championships .content .trophy img {
+  margin-bottom: 10px;
+  padding: 15px 0;
+
+  height: 60%;
+}
+
+
+#Championships .content .trophy h3 {
+  color: white;
+}
+
+#Championships .content .trophy h2 {
+  color: white;
+}
+
+#Championships .content .trophy h3 {
+  font-size: 36px;
+  font-weight: 900;
+  padding-top: 10px;
+  
+  
+}
+#Championships .content .trophy h2 {
+  font-weight: 600;
+  font-size: 20px;
+ 
+}
+
+
+
+#presidents {
+  background-color: #fdf9f9;
+  padding: 6rem 0;
+
+}
+
+#presidents .content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+#presidents  h1 {
+  margin: 3rem 0 6rem ;
+  text-align: center;
+  font-size: 40px;
+  color: #c50a0ad7;
+  font-weight: 900;
+   border-bottom: 2px dashed gold;
+   padding-bottom: 20px;
+}
+
+#presidents .item {
+  width: 255px;
+  height: 450px;
+  overflow: hidden;
+  background-color: #272121;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#presidents .item:hover {
+  overflow: auto;
+}
+
+#presidents .item img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  border-bottom: 2px solid white;
+}
+
+#presidents .time  {
+ font-size: 12px;
+ font-weight: 900;
+ color: #f3bf4d;
+}
+
+#presidents p {
+  color: white;
+  padding: 5px;
+}
+
+#presidents .item .name {
+color: #f3bf4d;
+font-size: 18px;
+font-weight: 900;
+padding-bottom: 5px;
+}
+
+/*عرض الاسكرول*/
+#presidents .item::-webkit-scrollbar {
+  width: 5px;
+}
+
+/*لون الاسكرول*/
+#presidents .item::-webkit-scrollbar-thumb {
+  background-color: #f3bf4d;
+  border-radius: 10px;
+}
+
+
+/*لون خلفية الاسكرول*/
+#presidents .item::-webkit-scrollbar-track {
+  background-color: #61605f;
+}
+
+
+#management
+{
+  background-color: #fdf9f9;
+  margin-bottom: 3rem;
+}
+
+#management  h1 {
+  margin: 6rem 0;
+  text-align: center;
+  font-size: 40px;
+  color: #c50a0ad7;
+  font-weight: 900;
+  border-bottom: 2px dashed gold;
+   padding-bottom: 20px;
+}
+
+
+#management .content
+{
+   display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+#management .content .item {
+  width: 250px;
+  height: 330px;
+  background-color: #272121;
+    border-radius: 10px;
+  text-align: center;
+}
+
+#management .item img {
+  width: 100%;
+  height: 70%;
+    border-radius: 10px;
+  object-fit: cover;
+  border-bottom: 2px solid white;
+}
+
+#management .item img.g {
+  color: white;
+}
+
+
+#management .item h2 {
+  color: #f3bf4d;
+  font-size: 18px;
+}
+
+#management .item p {
+  color: white;
+}
+
+
+footer {
+  background-color: #8b0000;
+  text-align: center;
+  color: white;
+  font-size: 18px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  margin-top: rem;
+}
+
+footer p {
+  animation: change 5s ease-in-out infinite; 
+}
+
+footer p  i {
+  animation: change 5s ease-in-out infinite; 
+}
+
+
+@keyframes change  {
+  0% {
+    color: white;
+  }
+
+  50% {
+    color: #f3bf4d;
+  }
+
+  100%  {
+    color :white
+  }
+}
+
+footer i {
+  color: white;
+}
+
+
+footer span {
+  font-weight: 600;
+}
+
+
+#Championships .trophy,
+#management .item {
+  transition: 0.3s;
+}
+
+
+#Championships .trophy:hover,
+#management .item:hover {
+  transform: translateY(-10px);
+}
+
+
+
+/*mobile*/
+@media (max-width: 600px) {
+
+  #navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+  }
+
+  #navbar img {
+    margin: 0 0 10px 0;
+  }
+
+  #navbar ul {
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    align-items: center;
+  margin-bottom: 2rem;
+  }
+
+    
+
+  #navbar ul li {
+    padding: 10px 0;
+  }
+
+  #navbar ul li a {
+    font-size: 16px;
+  }
+
+
+#history h1 {
+  font-size: 24px;
+}
+
+#history .content {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  font-size: 14px;
+}
+
+}
+
+
+
+@media (max-width: 900px) and (min-width: 601px) {
+
+#history .content {
+  display: flex;
+  flex-direction: column;
+}
+
+#history .content .image {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+flex-direction: row;
+justify-content: center;
+
+}
+
+#history .content .image .im {
+   margin: 5px 0;
+   text-align: center;
+}
+
+  #navbar ul {
+    margin-right: 2rem;
+  }
+
+  #navbar img {
+    margin-left: 2rem;
+  }
+}
+
